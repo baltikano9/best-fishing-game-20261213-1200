@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moonlit Catch</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #050d1a; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #0b1c33; cursor: crosshair; outline: none; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" tabindex="0"></canvas>
+<!-- Classic scripts (not ES modules) so the page also works when opened straight from disk. Order matters. -->
+<script src="src/util.js"></script>
+<script src="src/fish-species.js"></script>
+<script src="src/lake.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/fx.js"></script>
+<script src="src/shop-log.js"></script>
+<script src="src/scenery.js"></script>
+<script src="src/angler.js"></script>
+<script src="src/cast.js"></script>
+<script src="src/fight.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/screens.js"></script>
+<script src="src/render.js"></script>
+<script src="src/staging.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
